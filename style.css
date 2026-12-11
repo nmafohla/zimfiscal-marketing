@@ -20,13 +20,10 @@ nav { display: flex; justify-content: space-between; align-items: center; paddin
 .card .icon { font-size: 2rem; margin-bottom: 12px; }
 .card h3 { margin-bottom: 8px; }
 .card p { color: #aaa; font-size: 0.95rem; }
-.compare { background: #0a0a10; }
-.compare-table { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 700px; margin: 0 auto; }
-.compare-col { background: #1a1a24; padding: 28px; border-radius: 16px; }
-.compare-col.featured { border: 2px solid #6366f1; }
-.compare-col ul { list-style: none; margin-top: 16px; }
-.compare-col li { padding: 6px 0; color: #ccc; }
-.compare-col li::before { content: "• "; color: #6366f1; }
+.vs { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.vs th, .vs td { padding: 12px; text-align: left; border-bottom: 1px solid #2a2a3a; }
+.vs th { background: #1a1a24; }
+.vs th:last-child, .vs td:last-child { color: #818cf8; font-weight: 600; }
 .pricing { background: #0a0a10; }
 .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 700px; margin: 0 auto; }
 .price-card { background: #1a1a24; padding: 32px; border-radius: 16px; text-align: center; position: relative; }
